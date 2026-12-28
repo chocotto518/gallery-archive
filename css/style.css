@@ -1135,4 +1135,9 @@ img {
   .footer-inner {
     padding: 0 24px;
   }
+
+  /* ★追加: TOPに戻るボタン（右下に固定）が注意書きの文字に重ならないよう、下に余白をとる */
+  .footer {
+    padding-bottom: 96px;
+  }
 }
