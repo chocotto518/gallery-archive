@@ -41,6 +41,7 @@
 ## やったこと
 
 - 2026-12-28
+  - トップページの各セクションの見出しの下に説明文を追加
   - お問い合わせフォーム（`contact.html`、送信後は `thanks.html`。Netlify Forms）と、フッターに掲載についての一文を追加
   - スマホのホーム画面に追加したときのアイコンを設定した（ファビコンのマーク＋クリーム背景。`img/apple-touch-icon.png`・`img/icon-192.png`・`img/icon-512.png`・`site.webmanifest`）
 - 2026-11-25
