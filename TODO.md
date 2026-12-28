@@ -34,7 +34,7 @@
 - サイトの追加・修正は `js/sites-data.js` だけを書き換える
 - `id` は一度決めたら変えない（お気に入りの保存に使っているため、変えると登録が消える）
 - `<script>` の読み込み順は `sites-data.js` → `common.js` → `script.js` / `favorites.js` のまま崩さない
-- お問い合わせフォームの送信内容は Netlify の管理画面（Forms）で見る。掲載の取り下げ依頼が来たら、すぐ `js/sites-data.js` から外す
+- お問い合わせフォームの送信内容は Netlify の管理画面（Forms）で見る（フォームの検出は 2026-12-28 に有効化済み）。掲載の取り下げ依頼が来たら、すぐ `js/sites-data.js` から外す
 - `index.html` の `google-site-verification` タグは消さない（Search Console の所有権の確認に使っている）
 - 公開は GitHub の `main` 経由だけ。Netlify にフォルダをドラッグして上げる方法（Netlify Drop）は使わない
 
