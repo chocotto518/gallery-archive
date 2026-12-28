@@ -297,6 +297,15 @@ img {
   height: 30px;
 }
 
+/* ★追加: セクションの説明文（見出しの下） */
+.section-desc {
+  max-width: 720px;
+  margin: -8px 0 24px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #172C66;
+}
+
 
 
 
