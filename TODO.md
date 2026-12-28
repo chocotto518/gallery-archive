@@ -26,17 +26,22 @@
   - 文字をアウトライン化した SVG か、横1000px くらいの PNG があれば作り直せる
 
 
+- [ ] **フッターの「© 2026 Archive All rights reserved.」の書き方を見直すか**
+  - サムネイルなど他サイトのものも含めて、全部 Arch!ve の権利のように読めてしまう。掲載についての一文は足したので、このままでもよいかは要相談
+
 ## 決まりごと
 
 - サイトの追加・修正は `js/sites-data.js` だけを書き換える
 - `id` は一度決めたら変えない（お気に入りの保存に使っているため、変えると登録が消える）
 - `<script>` の読み込み順は `sites-data.js` → `common.js` → `script.js` / `favorites.js` のまま崩さない
+- お問い合わせフォームの送信内容は Netlify の管理画面（Forms）で見る（フォームの検出は 2026-12-28 に有効化済み）。掲載の取り下げ依頼が来たら、すぐ `js/sites-data.js` から外す
 - `index.html` の `google-site-verification` タグは消さない（Search Console の所有権の確認に使っている）
 - 公開は GitHub の `main` 経由だけ。Netlify にフォルダをドラッグして上げる方法（Netlify Drop）は使わない
 
 ## やったこと
 
 - 2026-12-28
+  - お問い合わせフォーム（`contact.html`、送信後は `thanks.html`。Netlify Forms）と、フッターに掲載についての一文を追加
   - スマホのホーム画面に追加したときのアイコンを設定した（ファビコンのマーク＋クリーム背景。`img/apple-touch-icon.png`・`img/icon-192.png`・`img/icon-512.png`・`site.webmanifest`）
 - 2026-11-25
   - Google Search Console に登録した（`index.html` の `google-site-verification` タグは消さない）

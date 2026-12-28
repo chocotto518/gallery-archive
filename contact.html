@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arch!ve - お問い合わせ</title>
+
+    <!-- ★追加: URLを共有したときのカード（OGP） -->
+    <meta name="description" content="個性豊かなギャラリーサイトをぎゅぎゅっと集めました！Web・配色・アイコン・UIなど、ジャンル別に探せるので、いつもと違う参考サイトがきっと見つかります。新しいアイデアの入り口にどうぞ。">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Arch!ve">
+    <meta property="og:title" content="Arch!ve - お問い合わせ">
+    <meta property="og:description" content="個性豊かなギャラリーサイトをぎゅぎゅっと集めました！Web・配色・アイコン・UIなど、ジャンル別に探せるので、いつもと違う参考サイトがきっと見つかります。新しいアイデアの入り口にどうぞ。">
+    <meta property="og:url" content="https://gallery-archive.netlify.app/contact.html">
+    <meta property="og:image" content="https://gallery-archive.netlify.app/img/ogp.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="ja_JP">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="img/favicon.webp">
+    <!-- ★追加: スマホのホーム画面に追加したときのアイコン -->
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="apple-mobile-web-app-title" content="Arch!ve">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <!-- ヘッダー -->
+    <header class="header">
+      <div class="header-inner">
+        <p class="header-logo">
+          <!-- ★クリックでトップページに戻れるようにリンクにした -->
+          <a href="index.html"><img src="img/logo.png" alt=""></a>
+        </p>
+        <!-- ★追加: スマホ用のメニューボタン（768px以下で表示） -->
+        <button class="header-menu-btn" id="menuBtn" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="headerNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="header-nav" id="headerNav">
+          <ul class="header-nav-list">
+            <li class="header-nav-item">
+              <a href="index.html#website">
+                <span>Web</span>
+                <span>Web</span>
+              </a>
+            </li>
+            <li class="header-nav-item">
+              <a href="index.html#color">
+                <span>Color</span>
+                <span>Color</span>
+              </a>
+            </li>
+            <li class="header-nav-item">
+              <a href="index.html#icon">
+                <span>Icon</span>
+                <span>Icon</span>
+              </a>
+            </li>
+            <li class="header-nav-item">
+              <a href="index.html#ui">
+                <span>UI</span>
+                <span>UI</span>
+              </a>
+            </li>
+            <li class="header-nav-item">
+              <a href="index.html#other">
+                <span>Other</span>
+                <span>Other</span>
+              </a>
+            </li>
+                        <li class="header-fav-btn">
+              <a href="favorites.html">
+                <img src="img/fav-fill.svg" alt="お気に入り">
+                <span class="header-fav-label">Favorites</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- お問い合わせ -->
+      <section class="section" id="contact">
+        <div class="section-inner">
+          <h2 class="section-title">Contact</h2>
+
+          <div class="contact">
+            <p class="contact-lead">
+              掲載しているサイトについてのご連絡（掲載内容の修正・掲載の取り下げなど）や、ご意見はこちらからお送りください。<br>
+              掲載の取り下げのご依頼は、確認でき次第すみやかに対応します。
+            </p>
+
+            <!-- Netlify Forms：data-netlify="true" を付けると、送信内容が Netlify の管理画面に届く -->
+            <form class="contact-form" name="contact" method="POST" action="thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="contact">
+              <!-- 迷惑メール対策（人には見えない欄。ここに入力があったら送信を無視する） -->
+              <p class="contact-hidden">
+                <label>この欄は空のままにしてください <input name="bot-field"></label>
+              </p>
+
+              <div class="contact-field">
+                <label for="contactType">お問い合わせの種類 <span class="contact-required">必須</span></label>
+                <select id="contactType" name="type" required>
+                  <option value="">選択してください</option>
+                  <option value="掲載内容の修正">掲載内容の修正</option>
+                  <option value="掲載の取り下げ">掲載の取り下げ</option>
+                  <option value="サイトの紹介">サイトの紹介（掲載してほしいサイト）</option>
+                  <option value="その他">その他</option>
+                </select>
+              </div>
+
+              <div class="contact-field">
+                <label for="contactSite">対象のサイト名・URL <span class="contact-optional">任意</span></label>
+                <input id="contactSite" type="text" name="site" placeholder="例：Arch!ve（https://gallery-archive.netlify.app/）">
+              </div>
+
+              <div class="contact-field">
+                <label for="contactName">お名前 <span class="contact-optional">任意</span></label>
+                <input id="contactName" type="text" name="name" autocomplete="name">
+              </div>
+
+              <div class="contact-field">
+                <label for="contactEmail">メールアドレス <span class="contact-optional">任意</span></label>
+                <input id="contactEmail" type="email" name="email" autocomplete="email">
+                <p class="contact-note">返信が必要な場合はご入力ください。</p>
+              </div>
+
+              <div class="contact-field">
+                <label for="contactMessage">内容 <span class="contact-required">必須</span></label>
+                <textarea id="contactMessage" name="message" rows="6" required></textarea>
+              </div>
+
+              <button class="contact-submit" type="submit">送信する</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <p class="footer-logo"><a href="index.html"><img src="img/logo.png" alt=""></a></p>
+        <nav class="footer-nav">
+          <ul class="footer-nav-list">
+            <li><a href="index.html#website">Web</a></li>
+            <li><a href="index.html#color">Color</a></li>
+            <li><a href="index.html#icon">Icon</a></li>
+            <li><a href="index.html#ui">UI</a></li>
+            <li><a href="index.html#other">Other</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="favorites.html"><img src="img/fav-fill.svg" class="footer-fav"></a></li>
+          </ul>
+        </nav>
+        <p class="footer-note">掲載サイトの名称・スクリーンショットの著作権は、各サイトの運営者に帰属します。<br>掲載に問題がある場合は、<a href="contact.html">お問い合わせフォーム</a>からご連絡ください。</p>
+        <p class="footer-copy">© 2026 Archive All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+  </body>
+</html>
