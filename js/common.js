@@ -75,19 +75,22 @@ function openModal(event, btn) {
   modalOverlay.classList.add('visible');
 }
 
-modalClose.addEventListener('click', () => {
-  modalOverlay.classList.remove('visible');
-});
-
-modalOverlay.addEventListener('click', (event) => {
-  if (event.target === modalOverlay) {
+// ★変更: モーダルがないページ（お問い合わせなど）では何もしない
+if (modalOverlay) {
+  modalClose.addEventListener('click', () => {
     modalOverlay.classList.remove('visible');
-  }
-});
+  });
+
+  modalOverlay.addEventListener('click', (event) => {
+    if (event.target === modalOverlay) {
+      modalOverlay.classList.remove('visible');
+    }
+  });
+}
 
 // ★追加: Esc キーでも閉じる
 document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape') {
+  if (event.key === 'Escape' && modalOverlay) {
     modalOverlay.classList.remove('visible');
   }
 });

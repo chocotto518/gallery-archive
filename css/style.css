@@ -710,7 +710,9 @@ img {
 
 .footer-nav-list {
   display: flex;
-  gap: 30px;
+  flex-wrap: wrap; /* ★変更: 幅が足りないときは折り返す */
+  justify-content: center;
+  gap: 12px 30px;
 }
 
 .footer-nav-list a {
@@ -775,6 +777,121 @@ img {
 .back-btn-wrap {
   text-align: center;
   margin-top: 32px;
+}
+
+
+/* ========================
+   ★追加: お問い合わせ
+======================== */
+.contact {
+  max-width: 640px;
+  color: #172C66;
+}
+
+.contact-lead {
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+.contact-hidden {
+  display: none; /* 迷惑メール対策の欄は人には見せない */
+}
+
+.contact-field {
+  margin-bottom: 24px;
+}
+
+.contact-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.contact-required,
+.contact-optional {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.contact-required {
+  background-color: #172C66;
+  color: #FEF6E4;
+}
+
+.contact-optional {
+  border: 1px solid #172C66;
+  opacity: 0.6;
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+  width: 100%;
+  border: 2px solid #172C66;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 16px; /* 16px未満だとiPhoneで入力時に画面が拡大されてしまう */
+  font-family: inherit;
+  color: #172C66;
+  background-color: #FFFFFF;
+  outline: none;
+}
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+  box-shadow: 0 0 0 3px rgba(23, 44, 102, 0.2);
+}
+
+.contact-field textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.contact-note {
+  font-size: 12px;
+  margin-top: 6px;
+  opacity: 0.7;
+}
+
+.contact-submit {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: 48px;
+  margin: 8px auto 0;
+  border: none;
+  border-radius: 24px;
+  background-color: #172C66;
+  color: #FEF6E4;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.contact-submit:hover {
+  opacity: 0.8;
+}
+
+/* ★追加: フッターの掲載についての注意書き */
+.footer-note {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #FEF6E4;
+  opacity: 0.7;
+  text-align: center;
+}
+
+.footer-note a {
+  text-decoration: underline;
 }
 
 
