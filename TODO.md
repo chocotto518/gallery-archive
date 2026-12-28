@@ -36,6 +36,8 @@
 
 ## やったこと
 
+- 2026-12-28
+  - スマホのホーム画面に追加したときのアイコンを設定した（ファビコンのマーク＋クリーム背景。`img/apple-touch-icon.png`・`img/icon-192.png`・`img/icon-512.png`・`site.webmanifest`）
 - 2026-11-25
   - Google Search Console に登録した（`index.html` の `google-site-verification` タグは消さない）
   - スマホ（768px以下）のヘッダーメニューをハンバーガーメニューにした
