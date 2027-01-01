@@ -299,8 +299,7 @@ img {
 
 /* ★追加: セクションの説明文（見出しの下） */
 .section-desc {
-  max-width: 720px;
-  margin: -8px 0 24px;
+  margin: -8px 0 24px; /* ★変更: 横幅の上限をなくし、PCでは1行に収める */
   font-size: 14px;
   line-height: 1.8;
   color: #172C66;
